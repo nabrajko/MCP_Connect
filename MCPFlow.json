@@ -13,7 +13,7 @@
       ],
       "id": "6b410ee0-51e7-474c-b560-f35553a80cb8",
       "name": "When chat message received",
-      "webhookId": "75478c61-6802-4347-b749-1a36aaac7224"
+      "webhookId": "webhook id"
     },
     {
       "parameters": {
@@ -88,7 +88,7 @@
             {
               "id": "id-1",
               "name": "FIRECRAWL_API_KEY",
-              "value": "fc-5b97deb7aa334007abcb139ad4365883",
+              "value": "firecrawl key",
               "type": "string"
             }
           ]
@@ -116,7 +116,7 @@
         272,
         320
       ],
-      "id": "6763d1a0-53ed-4877-8e01-542f9d41d7cc",
+      "id": "MCP id",
       "name": "MCP Client"
     }
   ],
